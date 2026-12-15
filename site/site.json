@@ -1,0 +1,83 @@
+{
+  "org": "roboterax",
+  "repo": "m7",
+  "title": "M7 · RobotEra",
+  "lang": "en",
+  "index_label": "README.md",
+  "header_links": [
+    [
+      "Documents",
+      "index.html#documentation"
+    ],
+    [
+      "Manual",
+      "https://docs.cloud.robotera.com/en/manuals/M7.1/v1.14.0/"
+    ],
+    [
+      "Downloads",
+      "downloads.html"
+    ],
+    [
+      "Product page",
+      "https://www.robotera.com/en/#/product/M7"
+    ],
+    [
+      "GitHub",
+      "https://github.com/roboterax/m7"
+    ]
+  ],
+  "about": {
+    "description": "Upper-body humanoid robot, M7 (43 DoF) and M7.1 (42 DoF), with two XHAND1 dexterous hands.",
+    "links": [
+      [
+        "Product page",
+        "https://www.robotera.com/en/#/product/M7"
+      ],
+      [
+        "Data collection & VLA baseline",
+        "https://github.com/roboterax/robotera_vla"
+      ],
+      [
+        "Downloads",
+        "downloads.html"
+      ],
+      [
+        "Purchase inquiry",
+        "https://www.robotera.com/en/#/purchase"
+      ],
+      [
+        "robotera.com",
+        "https://www.robotera.com/"
+      ]
+    ],
+    "topics": [
+      "humanoid-robot",
+      "robotics",
+      "teleoperation",
+      "dexterous-manipulation",
+      "vla",
+      "ros2"
+    ]
+  },
+  "category_order": [
+    "spec",
+    "manual",
+    "faq",
+    "application",
+    "research",
+    "download"
+  ],
+  "category_names": {
+    "spec": "Specifications",
+    "manual": "Product manual",
+    "faq": "FAQ",
+    "application": "Application guides",
+    "research": "Research",
+    "download": "Downloads"
+  },
+  "sibling_sites": {
+    "xhand1": "https://roboterax.github.io/xhand1/",
+    "xhand1pro": "https://roboterax.github.io/xhand1pro/"
+  },
+  "footer": "Beijing Xingdongjiyuan Co. Ltd. (RobotEra) · Documentation © RobotEra"
+}
