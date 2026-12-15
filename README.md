@@ -9,7 +9,7 @@ M7 is RobotEra's upper-body humanoid robot for manipulation and embodied-AI rese
 ## Highlights
 
 - **Dexterous upper body.** M7 has 43 degrees of freedom — two 7-DoF arms, a 3-DoF waist, a 2-DoF neck and two 12-DoF hands; M7.1 has 42, with a 2-DoF waist.
-- **Wide reach.** 1660–1678 mm arm span without hands and a 2.1 m diameter workspace.
+- **Wide reach.** 1678 mm arm span without hands and a 2.1 m diameter workspace.
 - **Ready for data collection.** Meta Quest teleoperation, with a public dataset and a VLA training and inference baseline.
 
 ## Specifications
@@ -22,8 +22,8 @@ M7 is RobotEra's upper-body humanoid robot for manipulation and embodied-AI rese
 | Waist | 3 DoF | 2 DoF |
 | Neck | 2 DoF | 2 DoF |
 | Dexterous hands | [XHAND1](https://github.com/roboterax/xhand1), 12 DoF × 2 | XHAND1, 12 DoF × 2 |
-| Arm length | 717 mm | 584 mm |
-| Arm span (without hands) | 1660 mm | 1678 mm |
+| Arm length | 584 mm | 584 mm |
+| Arm span (without hands) | 1678 mm | 1678 mm |
 | Workspace diameter | 2.1 m | 2.1 m |
 | Height | 1585–1810 mm, adjustable | 1700 mm (1600–1760) |
 | Weight | approx. 70 kg | 110 kg (with stand) |
@@ -36,7 +36,7 @@ M7 is RobotEra's upper-body humanoid robot for manipulation and embodied-AI rese
 | Interfaces | Ethernet · USB 4.0 · Wi-Fi 6 | Ethernet · USB 4.0 · Wi-Fi 6 |
 | ROS baseline | ROS 2 Humble | ROS 2 Humble |
 
-<p class="note">Specifications follow the <a href="https://docs.cloud.robotera.com/en/manuals/M7.1/v1.14.0/">M7.1 user manual</a> for M7.1 and the M7 product data sheet for M7. A specific project's configuration prevails.</p>
+<p class="note">Specifications follow the <a href="https://docs.cloud.robotera.com/en/manuals/M7.1/v1.14.0/">M7.1 user manual</a> (v1.14.0); the M7 column reflects its own payload, power and compute configuration. A specific project's configuration prevails.</p>
 
 ## Documentation
 
